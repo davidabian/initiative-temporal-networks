@@ -1,0 +1,72 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article."
+title: "initiative-temporal-networks: Reproducibility code for initiative measures in directed temporal networks"
+type: software
+authors:
+  - family-names: "Abián"
+    given-names: "David"
+    orcid: "https://orcid.org/0000-0002-4405-3652"
+  - family-names: "Ilarri"
+    given-names: "Sergio"
+    orcid: "https://orcid.org/0000-0002-7073-219X"
+  - family-names: "Trillo-Lado"
+    given-names: "Raquel"
+    orcid: "https://orcid.org/0000-0001-6008-1138"
+  - family-names: "Bernad"
+    given-names: "Jordi"
+    orcid: "https://orcid.org/0000-0001-8531-353X"
+version: "1.0.0"
+date-released: "2026-05-29"
+repository-code: "https://github.com/davidabian/initiative-temporal-networks"
+url: "https://github.com/davidabian/initiative-temporal-networks"
+keywords:
+  - temporal networks
+  - directed temporal networks
+  - temporal graph analysis
+  - network science
+  - node ranking
+  - network centrality
+  - initiative
+  - interaction initiation
+  - proactivity
+  - early outgoing behavior
+  - first-mover behavior
+  - first encounters
+  - event sequences
+  - order-based statistics
+  - Stack Exchange
+  - synthetic benchmark
+  - cross-site reproducibility
+  - reproducible research
+license: MIT
+references:
+  - type: data
+    title: "Supplementary results and figures for \"Initiative in Directed Temporal Networks: An Order-Based Measure for Early-Weighted Directionality\""
+    authors:
+      - family-names: "Abián"
+        given-names: "David"
+      - family-names: "Ilarri"
+        given-names: "Sergio"
+      - family-names: "Trillo-Lado"
+        given-names: "Raquel"
+      - family-names: "Bernad"
+        given-names: "Jordi"
+    doi: "10.5281/zenodo.20435924"
+    year: 2026
+preferred-citation:
+  type: article
+  title: "Initiative in Directed Temporal Networks: An Order-Based Measure for Early-Weighted Directionality"
+  authors:
+    - family-names: "Abián"
+      given-names: "David"
+      orcid: "https://orcid.org/0000-0002-4405-3652"
+    - family-names: "Ilarri"
+      given-names: "Sergio"
+      orcid: "https://orcid.org/0000-0002-7073-219X"
+    - family-names: "Trillo-Lado"
+      given-names: "Raquel"
+      orcid: "https://orcid.org/0000-0001-6008-1138"
+    - family-names: "Bernad"
+      given-names: "Jordi"
+      orcid: "https://orcid.org/0000-0001-8531-353X"
+  year: 2026
